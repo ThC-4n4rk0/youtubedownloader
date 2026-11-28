@@ -1,15 +1,14 @@
 #####   COMO UTILIZAR O BAIXADOR AUTOMÁTICO DE VÍDEO/ÁUDIO DO YOUTUBE   #####
 
+1) baixe e descompacte a versão .exe para Win10 no link abaixo:
+https://drive.google.com/file/d/1DyZz_1lC1D0Q1JaGhenkltzF9swv13UM/view?usp=drive_link
 
-
-Clique no arquivo iniciar.bat e ele vai criar o patch para o ffmpeg e ffprobe,
+2) Clique no arquivo iniciar.bat e ele vai criar o patch para o ffmpeg e ffprobe,
 assim o YouTubeDownloader vai funcionar corretamente.
 
 Você pode listar todos os canais youtube de onde deseja baixar todo o conteúdo.
 Escolha a pasta de destino dos arquivos baixados. As subpastas para cada canal listado são geradas automaticamente.
 
-Caso queira gerar o executável 
-1) baixar e descompactar https://www.gyan.dev/ffmpeg/builds/ffmpeg-git-essentials.7z
 Divirta-se!
 
 #########
