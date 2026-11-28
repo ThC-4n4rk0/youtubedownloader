@@ -9,6 +9,9 @@ assim o YouTubeDownloader vai funcionar corretamente.
 Você pode listar todos os canais youtube de onde deseja baixar todo o conteúdo.
 Escolha a pasta de destino dos arquivos baixados. As subpastas para cada canal listado são geradas automaticamente.
 
+3) Ou, rode o código fonte .py
+Se precisar, baixe o ffmpeg.exe https://www.gyan.dev/ffmpeg/builds/ffmpeg-git-essentials.7z
+ffmpeg precisa estar no PATH — sem ele, mp4/mkv/webm com áudio separado e mp3 falham.
 Divirta-se!
 
 #########
